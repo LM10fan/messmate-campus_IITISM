@@ -1,0 +1,197 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MessMate V5 • IIT ISM</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6f1;color:#24231f;font:15px/1.48 -apple-system,BlinkMacSystemFont,Arial,sans-serif}main{max-width:1050px;margin:auto;padding:20px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}header{margin-bottom:20px}strong{font-size:25px;letter-spacing:-1px}em{color:#df4908;font-style:normal}small{display:block;font-size:13px;color:#67655e}button,input,select{font:inherit;padding:10px 12px;border-radius:12px;border:1px solid #dedbd5;background:white;color:inherit;min-width:0}button{cursor:pointer;font-weight:650}button:hover{filter:brightness(.94)}.go{background:#e94d08;color:white;border:0;padding:13px 18px}.hero{background:#21253f;color:white;position:relative;overflow:hidden;padding:26px;border-radius:22px}.hero:after{content:'🍜';position:absolute;font-size:146px;right:4%;top:0;transform:rotate(12deg)}h1{font-size:34px;letter-spacing:-1.3px;margin:8px 0 18px;line-height:1.1}form{display:flex;gap:6px;max-width:650px;position:relative;z-index:1}form input{flex:1;color:#222}label{font-size:13px}section{background:white;border:1px solid #eae6df;padding:20px;border-radius:19px;margin:14px 0}h2{font-size:20px;letter-spacing:-.5px;margin:0 0 10px}b{font-size:16px}.grid{display:grid;grid-template-columns:1fr 1.23fr;gap:16px}.member{display:grid;grid-template-columns:1fr 1fr 82px 31px;gap:5px;margin:9px 0}.member>*{padding:9px 5px;width:100%}.pill{background:#ffede0;color:#a43b00;padding:5px 11px;border-radius:20px;font-weight:bold;font-size:13px}.good{color:#087452}.bad{color:#b03215}.offer{background:#fff0d9}.meter{display:flex;gap:5px;margin:14px 0}.meter i{height:7px;border-radius:8px;flex:1;background:#e2d7c2}.meter .on{background:#f3611d}article{padding:15px 0;border-top:1px solid #eae6df}details{margin:10px 0}summary{cursor:pointer;color:#665e52;font-size:14px}dialog{width:min(455px,94vw);border:0;border-radius:22px;padding:24px;color:inherit}dialog::backdrop{background:#15152b99}.wide{width:100%}.line{margin:8px 0}.hero label{color:#ffbd92;letter-spacing:1px;font-weight:bold}footer{text-align:center;padding:14px;font-size:12px;color:#776f64}@media(max-width:820px){.grid{display:block}.hero:after{display:none}main{padding:12px}h1{font-size:26px}section,.hero{padding:15px}strong{font-size:22px}.member{grid-template-columns:1fr 1fr 69px 27px}button{padding:8px}form .go{padding:10px}input,select{font-size:16px}}
+body{background:#e7e6e2}main,#home{max-width:450px;margin:auto;background:#faf9f7;min-height:100vh;padding:15px}.grid{display:block}.hero:after{display:none}h1{font-size:25px}.hero,section{padding:15px}form .go{padding:10px}.member{grid-template-columns:1fr 1fr 66px 28px}#home{background:white}.banner{background:linear-gradient(125deg,#321756,#64239a);padding:24px;color:white;border-radius:24px;margin:22px 0}.banner button{color:#431471}#home .row button{flex:1;font-size:14px;padding:12px 2px}#home button span{display:block;font-size:38px}.top{background:#fff0e5;margin:-15px -15px 20px;padding:26px 16px;border-radius:0 0 25px 25px}.top button{margin-top:18px;text-align:left;color:#65605c}.entry{background:#fff4e9;border:0;text-align:left;margin:8px 0;padding:16px}header{flex-wrap:wrap}header strong{font-size:19px}body{font-family:system-ui,sans-serif}#home .banner{background:linear-gradient(90deg,#280d49 10%,#31095bc9 60%,#32095633),url(https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700) center/cover,#41135e}.banner p{width:72%}#home .row button{border:0}#home .row button span{display:grid;place-items:center;width:74px;height:74px;margin:0 auto 7px;border-radius:50%;background:#fff0de;overflow:hidden;position:relative}span img{position:absolute;width:100%;height:100%;object-fit:cover}.hero{background:#331450}.hero h1{font-size:23px}#shortlist{padding:15px;background:#fff;border-radius:17px;margin:12px 0;border:1px solid #e7e2dd}#shortlist button{padding:6px 10px;color:#bf4100}.pick{padding:10px 0;border-bottom:1px solid #eee}.pick:last-child{border:0}.pick:first-of-type{color:#087452}article{margin-top:12px;padding:14px;border:1px solid #dedede;border-radius:16px}article:first-child{border:1px solid #38a37e;background:#f4fff9}.member input{font-size:14px}.go{background:#d74400}#shortlist small{font-size:12px}.sticky{position:sticky;bottom:8px;background:#242037;color:white;border:none;padding:14px;box-shadow:0 4px 16px #1113;z-index:2}</style><style>
+#home .banner,.hero{border-radius:24px;box-shadow:0 9px 20px #49216722}
+#home .entry{border-radius:18px;padding:19px;background:#fff2dd}
+#home .entry:first-of-type{background:#20183d;color:white}
+#home .entry:first-of-type small{color:#eee}
+#list article{padding:16px;border-radius:20px;background:white;box-shadow:0 4px 14px #28170a09}
+#list article:first-child{border:2px solid #13845d}
+#list article b{font-size:17px}
+#list article summary{font-weight:650;padding:9px 0}
+#reason p.good,.win{background:#e6f8ef;color:#085f44;padding:14px;border-radius:14px}
+dialog{max-width:min(440px,94vw);border-radius:26px;padding:22px}
+dialog h1{letter-spacing:10px;text-align:center;background:#fff0df;padding:15px;border-radius:14px}
+.go{background:#cc4400!important;color:white}
+#jump{background:#ca4200;bottom:8px}
+#heading{scroll-margin-top:12px}
+#list .shot{width:65px;height:65px;object-fit:cover;border-radius:15px}
+#list .rest{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.rest div{flex:1}
+#quick{background:#ffefe3;color:#a43500;border:0;margin:12px 0}
+.member>*{min-width:0}
+</style>
+<div id="home"><div style="background:#163b30;color:white;text-align:center;padding:10px;margin:-15px -15px 15px;font-weight:bold">MessMate V5 · Campus Edition</div><div class="top"><div class="row"><strong><em>●</em> Amber Hostel</strong><span class="pill">PM</span></div><small>IIT (ISM) Dhanbad · Amber gate</small><button class="wide" onclick="start()">⌕　 Open sample meal planner</button></div>
+<div class="row"><strong>Food</strong><small>Swiggy campus concept · Demo</small></div>
+<div class="banner"><label>✦ MESSMATE / CAMPUS</label><h1 style="font-size:32px">Biryani for four?</h1><p>Compare five menus at Amber gate. See what each friend pays for food.</p><button onclick="openCompare()">Compare biryani →</button></div>
+<h2>What’s on your mind?</h2><div class="row"><button onclick="openCompare()"><span>🍛<img alt="" src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=200&h=200&fit=crop" onerror="this.remove()"></span>Biryani</button><button onclick="start(1)"><span>🍕<img alt="" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=200&h=200&fit=crop" onerror="this.remove()"></span>Pizza</button><button onclick="start(2)"><span>🍔<img alt="" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=200&h=200&fit=crop" onerror="this.remove()"></span>Burger</button></div>
+<h2 style="margin-top:25px">Campus specials</h2>
+<button class="entry wide" onclick="start(1,true)">🌙　NightShift · 1:30 am →<small>Explore sample late-night menus</small></button>
+<button class="entry wide" onclick="start();$('reward').scrollIntoView()">🎁　CampusPass →<small>Check your four-day streak</small></button>
+<footer>Team EnCyClOpEdIc · Private demo · saved menus & simulations</footer></div><main hidden><small>MessMate V5 · Campus Edition</small><button style="margin-bottom:14px" onclick="document.querySelector('main').hidden=true;$('home').hidden=false;scrollTo(0,0)">← Food</button><header><div><strong>Mess<em>Mate</em></strong><small>IIT (ISM) Dhanbad · Amber gate</small></div><div><span class="pill">Demo data</span> <button onclick="location.reload()">Reset</button></div></header>
+<div class="hero"><label>SWIGGY  /  CAMPUS CONCEPT</label><h1>What’s everyone craving?</h1><form id="ask"><input id="query" aria-label="Host request" value="Chicken biryani under ₹180 in 35 min"><button class="go">Find meals</button></form><div id="msg" style="margin-top:10px;font-size:13px;max-width:650px">Try: “Veg pizza under ₹200 in 30 min”</div></div>
+<div class="grid"><div><section><div class="row"><h2>Who’s eating?</h2><span class="pill" id="mode"></span></div><small>Name · Meal preference · Max ₹ incl. fees</small><button class="wide" id="quick" onclick="squad()">Load hostel squad · 4 friends →</button><div id="people"></div><button class="wide" id="add">+ Add Student 2</button>
+<p class="row">Dish <select id="dish"><option>Biryani</option><option>Pizza</option><option>Burger</option></select></p>
+<div class="row">Order time <select id="time"><option>11:30 pm</option><option>1:30 am</option><option>7:30 pm</option></select></div>
+<p class="row">Delivery within <select id="eta"><option>35</option><option>20</option><option>30</option><option>45</option><option>60</option></select> min</p>
+<label><input type="checkbox" id="student" checked> Verified student · simulated</label></section>
+<section class="offer"><div class="row"><b>CampusPass</b><span id="progress"></span></div><div class="meter" id="meter"></div><div id="reward"></div><details><summary>Offer rules & demo controls</summary>One completed student order with food subtotal above ₹199 per day for four consecutive days. Day five: food credit up to ₹200. Fees extra. One offer per cart. NightShift: 80% off above ₹199, capped at ₹160, or ₹240 off at ₹600. Pilot assumes one verified host.<p><button onclick="streak=4;tomorrow=true;used=false;render()">Preview day 5</button> <button onclick="streak=3;tomorrow=false;used=false;render()">Back to day 4</button></p></details></section></div>
+<div><section><h2 id="heading"></h2><div id="reason"></div><div id="list"></div><details><summary>How we compare meals</summary>Same dish family and regular portion, one serving per person. Vegetarian selections use paneer, chicken selections use chicken. Discounts are proportional to food price; shared fees split equally, with rounding reconciled to the cart. All figures are simulated. NightShift denotes potential night partners, not verified opening hours.</details></section><section><b>Planner activity</b><small id="log"></small></section></div></div><button class="wide sticky" id="jump" onclick="document.getElementById('heading').scrollIntoView()">Compare</button>
+<footer>Team EnCyClOpEdIc · Private concept demo · No real orders, payments or restaurant partnerships</footer></main><dialog id="modal"></dialog>
+<script>
+const $=id=>document.getElementById(id), names=['Student 1','Student 2','Student 3','Student 4'],people=[{name:names[0],diet:1,max:180}];
+let tomorrow=false,used=false,streak=3,results=[],selected,otp;
+const money=n=>'₹'+Number(n.toFixed(2)),safe=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const photos=Array.from(document.querySelectorAll('#home img'),x=>x.src);const shops=[['Dum House',0,210,25,34,1],['Bowl & Co.',0,155,20,32,0],['Handi Kitchen',0,185,32,40,1],['Domino’s · campus',1,225,27,28,1],['Slice Club',1,170,19,35,0],['Pizza Lane',1,215,30,25,1],['KFC · campus',2,205,18,29,1],['Bun Stop',2,145,25,36,0],['Grill Club',2,215,32,26,1]];
+function start(d,late=false){$('home').hidden=true;document.querySelector('main').hidden=false;if(d!==undefined){$('dish').selectedIndex=d;$('query').value='';$('query').placeholder='Tell us your budget';$('time').selectedIndex=late?1:0}render();scrollTo(0,0)}
+function squad(){people.splice(0,people.length,...names.map((name,i)=>({name,diet:i?0:1,max:i?175:180})));$('dish').selectedIndex=0;$('eta').value='35';$('time').selectedIndex=0;$('query').value='';members();$('heading').scrollIntoView()}
+function members(){
+$('quick').hidden=people.length===4;
+ $('people').innerHTML=people.map((p,i)=>'<div class="member"><input aria-label="Name '+i+'" maxlength="18" value="'+safe(p.name)+'" oninput="people['+i+'].name=this.value;render()"><select aria-label="Diet '+i+'" onchange="people['+i+'].diet=this.selectedIndex;render()"><option>Veg</option><option '+(p.diet?'selected':'')+'>Chicken</option></select><input aria-label="Budget '+i+'" type="number" min="1" value="'+p.max+'" oninput="people['+i+'].max=Number(this.value);render()">'+(i?'<button aria-label="Remove '+i+'" onclick="people.splice('+i+',1);members()">×</button>':'')+'</div>').join('');
+ $('add').hidden=people.length>=4;$('add').textContent='+ Add '+names.find(n=>!people.some(p=>p.name===n));render()}
+$('add').onclick=()=>{people.push({name:names.find(n=>!people.some(p=>p.name===n)),diet:0,max:175});members()}
+function quote([name,d,base,mins,fees,night]){
+let prices=people.map(p=>base+p.diet*20),sum=prices.reduce((a,b)=>a+b),student=$('student').checked;
+let pass=student&&tomorrow&&streak===4&&!(night&&sum>=600),off=pass?Math.min(200,sum):student&&night&&sum>=600?240:student&&night&&sum>199?Math.min(160,sum*.8):0;
+let total=Math.round((sum-off+fees)*100),left=total;
+let shares=prices.map((v,i)=>{let cents=i===prices.length-1?left:Math.round(100*(v*(1-off/sum)+fees/prices.length));left-=cents;return cents/100});
+let fail=shares.map((v,i)=>v>people[i].max?safe(people[i].name)+' +'+money(v-people[i].max):'').filter(Boolean);
+return {name,mins,night,fees,sum,off,total:total/100,shares,fail,prices,offer:pass?'Day 5 credit':off===240?'Squad ₹240 off · ₹600 min':off?'80% off · ₹160 cap':!student?'Student pass off':!night?'No student offer':'Needs food above ₹199'}}
+function bill(q){return q.shares.map((v,i)=>'<div class="row line"><span>'+safe(people[i].name)+' · '+(q.label?'Chicken biryani':(people[i].diet?'Chicken':'Paneer')+' '+$('dish').value)+'<small>Menu '+money(q.prices[i])+' · Limit '+money(people[i].max)+'</small></span><b>'+money(v)+'</b></div>').join('')+'<small>Food '+money(q.sum)+' − '+money(q.off)+' discount + '+(q.label?'fees unknown':money(q.fees)+' fees & taxes')+'</small>'}
+function render(){
+let n=people.length;$('mode').textContent=['','Solo','Duo','Squad','Squad'][n]+' · '+n;
+$('progress').textContent=streak+'/4 days';$('meter').innerHTML=[1,2,3,4].map(i=>'<i class="'+(i<=streak?'on':'')+'"></i>').join('');
+$('reward').textContent=!$('student').checked?'Verify student status to unlock rewards.':used?'Day 5 credit redeemed. Start fresh tomorrow.':streak===4?(tomorrow?'Day 5 · ₹200 food credit available':'4/4 complete · Credit available tomorrow.'):streak===3?'One more order above ₹199 today unlocks up to ₹200 off food tomorrow.':'Start another four-day streak tomorrow.';
+let d=$('dish').selectedIndex,night=$('time').selectedIndex===1;
+results=shops.filter(s=>s[1]===d&&(!night||s[5])&&s[3]<=+$('eta').value).map(quote).sort((a,b)=>a.fail.length-b.fail.length||a.total-b.total);
+let ok=results.filter(q=>!q.fail.length),best=ok[0];
+$('heading').textContent=$('dish').value+' · '+ok.length+' matches';
+$('jump').textContent=best?'Compare '+$('dish').value+' · '+money(best.total)+' total ↓':'See why no meals fit ↓';
+$('reason').innerHTML=best?'<p class="good">Best fit: '+best.name+' has the lowest total within '+(n===1?'your':'everyone’s')+' budget and time limit.</p>':'<p class="bad">No match. Try a different dish, increase the delivery window or review the limits together.</p>';
+if(ok.length>1)$('reason').innerHTML+='<b class="good">Save '+money(ok[1].total-best.total)+' vs '+ok[1].name+' · fees included</b>';
+$('list').innerHTML=results.map((q,i)=>'<article><div class="rest"><img class="shot" alt="" src="'+photos[d]+'" onerror="this.hidden=true"><div><b>'+q.name+'</b><small>★ '+[4.5,4.3,4.1][shops.findIndex(r=>r[0]===q.name)%3]+' · '+q.mins+' min</small></div><b>'+money(q.total)+'</b></div><small>'+ (q.night?'NightShift · ':'')+q.offer+'</small><details '+(!i?'open':'')+'><summary>Individual shares · '+q.shares.map(money).join(' / ')+'</summary>'+bill(q)+'</details>'+(q.fail.length?'<div class="bad">Over budget: '+q.fail.join(', ')+'</div>':'<button class="wide '+(!i?'go':'')+'" onclick="review('+i+')">Review cart · '+money(q.total)+'</button>')+'</article>').join('');
+$('log').textContent='Offline rules · '+results.length+' sample menus within time · '+n+' individual limits checked per menu · '+ok.length+' valid carts. No live AI or MCP calls.'}
+for(let k of ['student','dish','time','eta'])$(k).onchange=render;
+$('ask').onsubmit=e=>{e.preventDefault();let s=$('query').value.toLowerCase(),d=['biryani','pizza','burger'].findIndex(k=>s.includes(k)),m=s.match(/(?:under|below|budget|₹|rs\.?)\s*₹?\s*(\d+)/),t=s.match(/(\d+)\s*min/);
+if(d<0){$('msg').textContent='Choose biryani, pizza or burger in this demo.';return}
+$('dish').selectedIndex=d;if(m)people[0].max=+m[1];if(t){let v=String(+t[1]);if(![...$('eta').options].some(o=>o.value===v))$('eta').add(new Option(v,v));$('eta').value=v}
+if(/chicken|non.?veg/.test(s))people[0].diet=1;else if(/veg|paneer/.test(s))people[0].diet=0;
+$('msg').textContent='Host: '+(people[0].diet?'Chicken':'Paneer')+' '+$('dish').value+' · '+money(people[0].max)+' max · '+$('eta').value+' min. Review preferences below.';members();$('heading').scrollIntoView({behavior:'smooth',block:'nearest'})};
+let modal=$('modal');
+function review(i){let q=selected=results[i];modal.innerHTML='<h2>'+q.name+(q.label?'</h2><p>'+q.label+' · food only, fees unknown</p><h2>Split':'')+'</h2>'+bill(q)+'<p><b>Total '+money(q.total)+'</b> · '+q.mins+' min</p><p class="win">'+q.offer+'</p><p>Amber gate · Prepaid simulation</p>Collector <select id="collector">'+people.map(p=>'<option>'+safe(p.name)+'</option>').join('')+'</select><p><label><input id="agree" type="checkbox"> Everyone agrees to these shares.</label></p><button class="go wide" onclick="confirmDemo()">Confirm demo order</button><p id="err"></p><button class="wide" onclick="modal.close()">Edit plan</button>';modal.showModal()}
+function confirmDemo(){if(!$('agree').checked){$('err').textContent='Confirm the shares first.';return}
+otp=String(Math.floor(1000+Math.random()*9000));modal.innerHTML='<h2>Preparing your order</h2><p>'+selected.name+' → Amber gate</p><p>'+safe($('collector').value)+' will collect · '+money(selected.total)+' paid (demo)</p><button class="go wide" onclick="arrive()">Simulate arrival</button>'}
+function arrive(){modal.innerHTML='<small>GATESAFE / STUDENT VIEW</small><h2>Meet your rider at Amber gate</h2>Only share this pickup code when you receive your food.<h1>'+otp+'</h1><button class="wide go" onclick="rider()">Switch to rider view →</button>'}
+function rider(){modal.innerHTML='<h2>GateSafe · Amber gate</h2><p>Rider view · Ask the collector for their code.</p><input id="code" inputmode="numeric" maxlength="4" placeholder="Rider enters code"><p id="err" class="bad"></p><button class="go wide" onclick="verify()">Verify pickup</button><button class="wide" onclick="arrive()">Back to student view</button>'}
+function verify(){if($('code').value!==otp){$('err').textContent='Code mismatch. Check with the collector.';return}
+let note='Order complete.';
+if(selected.offer==='Day 5 credit'){used=true;streak=0;note='Day 5 · '+money(selected.off)+' food credit redeemed. Start a new streak tomorrow.'}
+else if($('student').checked&&streak===3&&selected.sum>199){streak=4;note='4/4 days complete! You unlocked up to ₹200 off food tomorrow.'}
+else if(streak===4)note='Your Day 5 credit was not used.';
+modal.innerHTML='<small>GATESAFE · VERIFIED</small><h2>Meal collected ✓</h2><p>'+selected.name+' · Amber gate</p><b>'+money(selected.total)+' paid · simulation</b><p class="win">'+note+'</p>'+(streak===4&&!tomorrow?'<button class="wide go" onclick="tomorrow=true;finish()">Preview Day 5 →</button>':'')+'<button class="wide" onclick="finish()">Return to planner</button>'}
+function finish(){modal.close();if(!$("compare").hidden){draw();scrollTo(0,0);return}render();$('reward').scrollIntoView({block:'center'})}
+members()
+</script><style>
+#compare{max-width:460px;margin:auto;padding:18px;background:#faf8f6;min-height:100vh;color:#211c29;font:15px/1.45 system-ui}#compare h1{font-size:29px;letter-spacing:-1.3px;margin:10px 0}#compare button{cursor:pointer}#compare .bar{display:flex;gap:6px;align-items:center;justify-content:space-between;margin:10px 0}#compare .bar>*{min-width:0}#compare .bar input{width:47%}#compare .chip{background:#35204e;color:white}#compare .spot{background:linear-gradient(125deg,#271441,#603595);padding:18px;border-radius:22px;color:white;margin:14px 0}#compare .spot small{color:#eedafa}#compare .spot input{flex:1;color:#252130;background:white}#compare .card{background:white;padding:15px;border:1px solid #e6dfda;border-radius:18px;margin:12px 0}#compare .best{border:2px solid #078453}#compare .price{font-size:22px}#compare .tag{color:#08704e;font-weight:750;font-size:13px}#compare select{max-width:100%}#compare small{display:block;color:#68616e}#compare button{padding:10px}#compare details{margin:12px 0}#compare summary{cursor:pointer;font-weight:bold}#compare .wide{width:100%}#compare .bad{color:#aa3212}#compare .big{font-size:18px;letter-spacing:-.5px}
+</style>
+<style>
+body{background:#fff6ef} #fresh,#advice{margin-top:16px}.live-kicker{color:#a43a0c;font-size:.72rem;font-weight:850;letter-spacing:.1em}.livegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:12px;margin:14px 0}.tile{display:grid;text-align:left;gap:8px;padding:16px;background:#fff;border:1px solid #edd9cc;border-radius:17px;color:#261a16;overflow-wrap:anywhere}.tile strong{font-size:1rem}.tile-link,.live-price{color:#a43a0c;font-weight:850}.live-price{font-size:1.45rem}.live-meta{color:#645752;font-size:.88rem}.advisor{margin-top:20px;padding:18px;background:#fff3e8;border-radius:18px}.advisor form{display:flex;flex-wrap:wrap;align-items:end;gap:10px}.advisor label{display:grid;gap:5px;font-weight:700}.advisor input{width:106px}.advisor-result{font-weight:750}.evidence{border-top:1px solid #e7cdbb;padding:9px 0}.livesign{color:#99330b;font-weight:800}button:focus-visible,a:focus-visible{outline:3px solid #6b38a6;outline-offset:3px}button:disabled{opacity:.65}button:not(:disabled):hover{filter:brightness(.96);box-shadow:0 4px 15px #3b190a18}button{min-height:44px;transition:background .15s,box-shadow .15s}
+@media(min-width:840px){body #home,body #compare,body main{max-width:1120px;width:calc(100% - 48px);padding:28px;margin:22px auto;border-radius:26px}#cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}#home .banner{padding:48px}#live{padding:24px}}
+@media(max-width:550px){.advisor form .go{width:100%}.livegrid{grid-template-columns:1fr}}
+</style>
+<div id="compare" hidden>
+<div class="bar"><button onclick="backFood()">← Food</button><b class="big">Mess<em>Mate</em></b><button onclick="location.reload()">Reset</button></div>
+<b>Amber Hostel</b> · IIT (ISM) Dhanbad
+<div class="spot"><small>SWIGGY FOOD MCP　/　20 DEC 2026</small><h1>One order. Four budgets.</h1>Chicken biryani · saved menu prices
+<form class="bar" onsubmit="parsePlan();return false"><input aria-label="Meal request" id="request" placeholder="4 people under ₹300 each"><button class="go">Find →</button></form><small id="feedback">Try “2 people, 500 ml under ₹310 each”</small></div>
+<div class="bar"><b>Who's eating?</b><div id="sizes"></div></div>
+<details id="limits"><summary id="caption"></summary><small>Name and food budget per person (₹)</small><div id="friends"></div></details>
+<label>Compare portions<select class="wide" id="portion" onchange="draw()"><option>All five · sizes vary</option><option>Hyderabadi · 1 piece</option><option>Kolkata · 500 ml</option><option>Kolkata · 750 ml</option></select></label>
+<div class="bar">Delivery estimate<select id="deadline" onchange="draw()"><option value="60">Any listed ETA</option><option value="30">Within 30 min</option><option value="35">Within 35 min</option><option value="40">Within 40 min</option></select></div>
+<div class="offer card"><b id="passInfo"></b><small>CampusPass demo · four consecutive days above ₹199 unlock up to ₹200 off food on day 5. One verified host assumed.</small><div id="passAction"></div></div>
+<div id="answer" aria-live="polite"></div>
+<small>Food only. Packaging, taxes, delivery charges and coupons are unverified. Ratings are for restaurants. ETAs use the upper end of the saved range. All five listings were sponsored.</small>
+<div id="live" hidden class="card"><div class="live-kicker">● SWIGGY LIVE</div><h2>Explore restaurants</h2><p>Browse current menus for your saved Amber Hostel address.</p><button class="go" onclick="lookup()">Search Swiggy →</button><div id="fresh" aria-live="polite"></div><section class="advisor"><div class="live-kicker">MESSMATE ASSISTANT</div><h2>Find a bowl within budget</h2><p>Checks menus from the first three open results. Menu prices exclude fees.</p><form onsubmit="event.preventDefault();recommend()"><label>Max ₹ per person <input id="liveBudget" type="number" min="1" max="5000" value="350" required></label><label>Portion <select id="liveSize"><option value="any">Any</option><option value="500">500 ml</option><option value="750">750 ml</option></select></label><button class="go">Compare live menus →</button></form><div id="advice" aria-live="polite"></div></section></div>
+<div id="cards"></div>
+<details><summary>How prices are compared</summary>One serving per person. The lowest subtotal meeting every budget and ETA wins. Day 5 splits a single credit across the group. Equal volumes do not guarantee equal chicken portions. Requests use local rules, not a live AI model.</details>
+
+<button class="wide" onclick="backFood();start(0)">Mixed diets & student offers · simulation →</button>
+<footer>Team EnCyClOpEdIc · Competition prototype</footer></div>
+<script>
+const menus=[
+['Shahi Darbar – ISM',4.1,'30–40',1.6,['Dum · 1 piece',239],['Hyderabadi · 1 piece',239]],
+['Biryani Street – ISM',3.7,'25–30',1.6,['Kolkata dum · 1 piece',279],['Hyderabadi · 1 piece',279]],
+['Biryani Badshah',4.3,'25–35',2.5,['Kolkata · 500 ml',299],null,['Kolkata · 500 ml',299],['Kolkata · 750 ml',349]],
+['Bikkgane Biryani',4.2,'25–30',2.5,['Kolkata · 500 ml · 2 pieces',319],null,['Kolkata · 500 ml · 2 pieces',319],['Kolkata · 750 ml · 3 pieces',399]],
+['Biryani By Kilo',4.2,'35–45',2.6,['Kolkata · serves 1',399]]]
+let team=names.map(name=>({name,max:300,diet:1})),count=4,quotes=[],saved
+function openCompare(){$('home').hidden=true;$('compare').hidden=false;setSize(count);scrollTo(0,0)}
+function backFood(){$('compare').hidden=true;$('home').hidden=false;scrollTo(0,0)}
+function setSize(n){count=n;$('sizes').innerHTML=[1,2,3,4].map(i=>'<button class="'+(n===i?'chip':'')+'" onclick="setSize('+i+')">'+i+'</button>').join(' ')
+$('friends').innerHTML=team.slice(0,n).map((p,i)=>'<div class="bar"><input aria-label="Friend '+i+'" maxlength="18" value="'+safe(p.name)+'" oninput="team['+i+'].name=this.value;draw()"><input aria-label="Budget '+i+'" type="number" min="0" value="'+p.max+'" oninput="team['+i+'].max=Math.max(0,+this.value);draw()"></div>').join('');draw()}
+function parsePlan(){
+let s=$('request').value.toLowerCase(),n=s.match(/(\d+)\s*(?:friends|people|students|persons|pax)|for (\d+)\b/),b=s.match(/(?:under|budget|below|upto|up to|₹)\s*₹?\s*(\d+)/),t=s.match(/(\d+)\s*min/),k=/500\s*ml/.test(s)?2:/750\s*ml/.test(s)?3:/hyder|1 piece/.test(s)?1:0
+let num=n?+(n[1]||n[2]):/solo/.test(s)?1:count
+if(num<1||num>4||/veg|pizza|burger|total/.test(s)||(!n&&!b&&!k&&!t&&!/solo|biryani/.test(s))||t&&![30,35,40].includes(+t[1])){$('feedback').textContent='Try 1–4 people, ₹ per person, 500 ml or 750 ml, and 30, 35 or 40 min.';return}
+if(b)team.forEach(p=>p.max=+b[1]);$('portion').selectedIndex=k;$('deadline').value=t?t[1]:60;setSize(num);$('feedback').textContent='Updated your plan.'}
+function draw(){
+let group=team.slice(0,count),k=$('portion').selectedIndex,credit=tomorrow&&streak===4&&!used
+$('compare').querySelector('h1').textContent=count===1?'Biryani for one.':'Biryani for '+count+'.'
+$('caption').textContent='Edit budgets · '+group.map(p=>money(p.max)).join(' / ')
+$('passInfo').textContent=credit?'Day 5 · ₹200 credit applied':used?'Credit redeemed':streak+'/4 days · CampusPass'
+$('passAction').innerHTML=streak===4&&!credit?'<button onclick="tomorrow=true;draw()">Preview day 5 →</button>':''
+quotes=menus.filter(a=>a[4+k]).map(([name,r,mins,km,...opts])=>{
+let [label,price]=opts[k],sum=count*price,off=credit?Math.min(200,sum):0,total=sum-off,left=total*100,shares=group.map((p,i)=>{let v=Math.round(left/(count-i));left-=v;return v/100})
+let errors=group.flatMap((p,i)=>shares[i]>p.max?[safe(p.name)+' over by '+money(shares[i]-p.max)]:[])
+if(+mins.split('–')[1]>+$('deadline').value)errors.push('Outside time limit')
+return {name,r,mins,km,label,sum,off,total,price,prices:group.map(()=>price),shares,errors,offer:off?'Day 5 credit':'Menu price · no offer applied'}
+}).sort((a,b)=>Number(!!a.errors.length)-Number(!!b.errors.length)||a.total-b.total)
+let ok=quotes.filter(q=>!q.errors.length),a=ok[0]
+$('answer').innerHTML=a?'<p class="win"><b>'+a.name+' · '+money(a.total)+'</b><br>'+(ok.length>1?'Save '+money(ok[1].total-a.total)+' vs '+ok[1].name+' for '+count+'.':'Only match within your limits.')+'</p>':'<p class="bad">No match. Adjust budgets, size or delivery time.</p>'
+$('cards').innerHTML=quotes.map((q,i)=>'<div class="card '+(q===a?'best':'')+'">'+(q===a?'<span class="tag">LOWEST MATCHING SUBTOTAL</span>':'')+'<div class="bar"><b class="big">'+q.name+'</b><b class="price">'+money(q.total)+'</b></div><small>★ '+q.r+' · '+q.km+' km · '+q.mins+' min</small><p>'+q.label+'<br>'+money(q.price)+' × '+count+(q.off?' − '+money(q.off)+' credit':'')+'</p><details><summary>Split · '+money(q.shares[0])+' each'+(q.shares.some(x=>x!==q.shares[0])?' (rounded)':'')+'</summary>'+group.map((p,j)=>safe(p.name)+' · '+money(q.shares[j])).join('<br>')+'</details>'+(q.errors.length?'<small class="bad">'+q.errors.join(' · ')+'</small>':'<button class="wide '+(a===q?'go':'')+'" onclick="checkout('+i+')">Review demo · '+money(q.total)+'</button>')+'</div>').join('')}
+function checkout(i){saved=[people.slice(),results,$('student').checked];people.splice(0,people.length,...team.slice(0,count));results=quotes;$('student').checked=true;review(i)}
+modal.addEventListener('close',()=>{if(saved){people.splice(0,people.length,...saved[0]);results=saved[1];$('student').checked=saved[2];saved=null;members()}})
+$('live').hidden=location.hostname!=='127.0.0.1'||location.port!=='5174'
+const node=(tag,value,cls)=>{let e=document.createElement(tag);e.textContent=value??'';if(cls)e.className=cls;return e}
+function signIn(box){let a=node('a','Sign in with Swiggy →','livesign');a.href='/login';box.append(a)}
+async function liveRead(query){
+ const res=await fetch('/lookup?'+new URLSearchParams(query),{headers:{'X-MessMate':'1'}})
+ if(!res.ok)throw Error('Live lookup unavailable.')
+ return res.json()
+}
+let lastShops=[], liveSeq=0
+function showShops(box){
+ box.replaceChildren();const grid=node('div','','livegrid');box.append(grid)
+ for(const r of lastShops){const button=node('button','','tile');button.type='button';button.append(node('span','RESTAURANT','live-kicker'),node('strong',r.name),node('span',[r.km!=null?r.km+' km':null,r.eta].filter(Boolean).join(' · '),'live-meta'),node('span','View menu →','tile-link'));button.onclick=()=>lookup(r);grid.append(button)}
+}
+async function lookup(shop){
+ const box=$('fresh'),seq=++liveSeq;box.textContent=shop?'Loading '+shop.name+'…':'Finding restaurants…'
+ try{
+ const data=await liveRead(shop?{shop:shop.id}:{})
+ if(seq!==liveSeq)return
+ box.replaceChildren()
+ if(data.login)return signIn(box)
+ if(data.error)throw Error(data.error)
+ if(!shop){lastShops=data;if(data.length)showShops(box);else box.textContent='No open restaurants returned.';return}
+ const back=node('button','← Back to restaurants');back.onclick=()=>{++liveSeq;showShops(box)};box.append(back,node('h3',shop.name),node('p','Current menu · '+(shop.eta||'ETA unavailable')+' · Fees excluded','live-meta'))
+ const grid=node('div','','livegrid');box.append(grid)
+ for(const item of data){const card=node('article','','tile');card.append(node('span','CHICKEN BIRYANI','live-kicker'),node('strong',item.name),node('span',Number.isFinite(item.price)?'₹'+item.price:'Price unavailable','live-price'),node('span',item.variants?'Variants available':'Menu price','live-meta'));grid.append(card)}
+ if(!data.length)grid.textContent='No in-stock chicken biryani items returned.'
+ }catch(e){if(seq===liveSeq)box.textContent=e.message}
+}
+async function recommend(){
+ const box=$('advice'),button=$('liveBudget').form.querySelector('button');button.disabled=true;box.textContent='Checking live menus…'
+ try{
+ const data=await liveRead({budget:$('liveBudget').value,size:$('liveSize').value})
+ box.replaceChildren()
+ if(data.login)return signIn(box)
+ if(data.error)throw Error(data.error)
+ box.append(node('p',data.checked.length?'Checked: '+data.checked.map(r=>r.name+(r.ok?'':' (unavailable)')).join(' · '):'No open restaurants returned.','live-meta'))
+ box.append(node('p',data.explanation|| (data.matches.length?'Lowest matching menu price: '+data.matches[0].restaurant+' · ₹'+data.matches[0].price:'No verified match among the menus checked.'),'advisor-result'))
+ box.append(node('span',data.explanation?'AI summary grounded in the live results below':'Live results ranked by menu price','live-kicker'))
+ for(const m of data.matches)box.append(node('p',m.restaurant+' · '+m.name+' · ₹'+m.price+(m.eta?' · '+m.eta:''),'evidence'))
+ }catch(e){box.textContent=e.message}finally{button.disabled=false}
+}
+if(location.hash==='#connected'){openCompare();$('live').scrollIntoView()}
+</script></html>
