@@ -2,7 +2,7 @@
 
 **Swiggy campus case competition submission — Team EnCyClOpEdIc**
 
-[Open the MessMate prototype](https://messmate-ecru.vercel.app/) · [Run locally](#run-locally)
+[Open the MessMate prototype](https://messmate-ecru.vercel.app/) · [BLAZING screenshots](#-blazing-join-a-hostel-batch-and-track-it-to-your-gate) · [Run locally](#run-locally)
 
 MessMate helps hostel students decide what to order together. A shared plan brings dietary preferences, individual budgets and the campus pickup deadline into the meal decision, then shows what each person owes before the host confirms.
 
@@ -12,7 +12,20 @@ MessMate helps hostel students decide what to order together. A shared plan brin
 2. **Add friends → Duo → Squad:** Add one friend, then two more, with **Auto** selected. The same plan adapts as the group grows. In Squad, compare the two ranked picks and their diet, budget, arrival and coupon explanations.
 3. **Review the shared cart:** Apply a pick and change an item quantity. Review the fees, discount, payable total and updated shares. Try the join window and collector selection in the Party flow.
 4. **Food → GateSafe:** Open the saved Amber gate biryani comparison, review a demo order and simulate arrival. Switch from the student pickup code to rider verification.
-5. **Explore the other concepts:** Preview the CampusPass Day 5 credit, try a BLAZING group offer and open the separate Dineout flow in Duo.
+5. **BLAZING:** Open the BLAZING tab, join a hostel batch and follow its simulated delivery. Then preview the CampusPass Day 5 credit or explore Dineout in Duo.
+
+## 🔥 BLAZING: Join a hostel batch and track it to your gate
+
+BLAZING lets students join a time-limited restaurant batch for their hostel. Each restaurant card shows how many orders have joined, how many more are needed, or how much time is left. After ordering, students can switch between their batches to check each arrival estimate.
+
+- **See when to head to the gate.** The tracking card shows both the estimated arrival time and minutes remaining. An animated campus map shows the rider’s progress from the restaurant to Amber Hostel.
+- **Follow the whole delivery.** The timeline moves through group order placed → food being prepared → picked up by rider → on the way → delivered.
+
+| Rider heading to the restaurant | Order on its way to Amber Hostel |
+| --- | --- |
+| <img src="docs/images/blazing-rider-heading-to-restaurant.webp" alt="BLAZING shows the rider heading to KFC, food preparation highlighted, and 14 minutes remaining" width="370"> | <img src="docs/images/blazing-on-the-way.webp" alt="BLAZING shows the rider en route from KFC to Amber Hostel, with 5 minutes remaining" width="370"> |
+
+**Demo note:** Batch activity, orders, arrival times, and rider movement are simulated. The map does not use live GPS.
 
 ## What the submission demonstrates
 
