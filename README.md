@@ -16,12 +16,30 @@ MessMate helps hostel students decide what to order together. A shared plan brin
 
 ## Party: Stag, Duo and Squad
 
-**One plan adapts as friends join.** In Auto mode, one diner starts in **Stag**, adding a friend switches to **Duo**, and three or more diners unlock **Squad**.
+In Auto mode, Party selects **Stag** for one diner, **Duo** for two, and **Squad** for three or more. The mode can also be selected manually. The desktop captures below show both behaviors: Auto selects Squad for five diners, while the manual previews keep the existing party roster.
 
-| Stag · 1 diner | Duo · 2 diners | Squad · 3+ diners |
+| Stag · solo ordering | Duo · two-person ordering | Squad · group ordering |
 | --- | --- | --- |
-| <img src="docs/images/party-stag.jpg" alt="Party in Auto Stag mode for one diner" width="250"> | <img src="docs/images/party-duo.jpg" alt="Party switches to Auto Duo mode when one friend joins" width="250"> | <img src="docs/images/party-squad.jpg" alt="Party switches to Auto Squad mode for three diners" width="250"> |
-| See open restaurants, check your budget and review the full price before paying. | Use one cart and split the bill item by item, or try the separate Dineout flow. | Rank meals against everyone’s diets and budgets, set a join window and let the host confirm. |
+| <img src="docs/images/party-desktop/manual-stag.webp" alt="Stag selected manually with the party roster still visible" width="290"> | <img src="docs/images/party-desktop/manual-duo.webp" alt="Duo selected manually with the party roster still visible" width="290"> | <img src="docs/images/party-desktop/auto-squad.webp" alt="Auto selects Squad for five diners with individual budgets and diets" width="290"> |
+| Check open restaurants and the full price against your budget. | Use one cart and split item by item, or try Dineout. | Combine diets and budgets, rank picks, and set a join window. |
+
+### Squad walkthrough: from ranked picks to gate handoff
+
+| Step | Desktop screenshot |
+| --- | --- |
+| **1. Compare ranked picks.** Review diet coverage, price per person, discounts and arrival before curfew. | <img src="docs/images/party-desktop/ranked-picks.webp" alt="Two ranked restaurant picks and the join window" width="560"> |
+| **2. Review the split.** See the total, the average per person and each diner's share, including tax and fees. | <img src="docs/images/party-desktop/bill-split.webp" alt="Ranked picks alongside the six-person bill split" width="560"> |
+| **3. Choose a collector.** Pick one person to meet the rider at Amber Hostel’s main gate. | <img src="docs/images/party-desktop/gate-collector.webp" alt="Collector selection for the Amber Hostel main gate drop" width="560"> |
+| **4. Confirm the demo order.** The order screen shows the simulated OTP, delivery status and amounts owed to the host. | <img src="docs/images/party-desktop/order-confirmed.webp" alt="Simulated order confirmation with delivery OTP and individual amounts" width="560"> |
+
+<details>
+<summary>More desktop mode screenshots</summary>
+
+| Stag manual preview with six diners | Squad manual preview with six diners |
+| --- | --- |
+| <img src="docs/images/party-desktop/manual-stag-six.webp" alt="Stag manually selected with six diners still on the roster" width="420"> | <img src="docs/images/party-desktop/manual-squad.webp" alt="Squad manually selected with six diners" width="420"> |
+
+</details>
 
 ## 🔥 BLAZING: Join a hostel batch and track it to your gate
 
