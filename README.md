@@ -1,24 +1,52 @@
-# MessMate Campus
+# MessMate · IIT (ISM) Dhanbad
 
-A responsive campus food prototype for IIT (ISM) Dhanbad.
+**Swiggy campus case competition submission — Team EnCyClOpEdIc**
 
-## Web and mobile demo
+[Open the MessMate prototype](https://messmate-ecru.vercel.app/) · [Run locally](#run-locally)
 
-Serve `public/` as a static site. The hosted version uses saved menu data and simulated checkout and pickup. It never accesses a personal Swiggy account.
+MessMate helps hostel students decide what to order together. A shared plan brings dietary preferences, individual budgets and the campus pickup deadline into the meal decision, then shows what each person owes before the host confirms.
 
-## Local live demo
+## Reviewer walkthrough
 
-1. Use Node.js 22 or newer.
-2. Run `node MessMateLive.mjs` from the repository.
-3. Visit http://127.0.0.1:5174, open Explore restaurants, and authorize Swiggy when prompted.
-4. For optional AI summaries, run Ollama locally and start the server with `MESSMATE_MODEL=<installed-model-tag> node MessMateLive.mjs`.
+1. **Party → Stag:** Start with one diner. Set a diet and budget and explore restaurant options.
+2. **Add friends → Duo → Squad:** Add one friend, then two more, with **Auto** selected. The same plan adapts as the group grows. In Squad, compare the two ranked picks and their diet, budget, arrival and coupon explanations.
+3. **Review the shared cart:** Apply a pick and change an item quantity. Review the fees, discount, payable total and updated shares. Try the join window and collector selection in the Party flow.
+4. **Food → GateSafe:** Open the saved Amber gate biryani comparison, review a demo order and simulate arrival. Switch from the student pickup code to rider verification.
+5. **Explore the other concepts:** Preview the CampusPass Day 5 credit, try a BLAZING group offer and open the separate Dineout flow in Duo.
 
-Live comparison checks up to three open restaurants for the saved Amber Hostel address and ranks eligible items by menu price before fees. AI summaries use those returned items. Checkout is simulated.
+## What the submission demonstrates
 
-## Contributing
+| Experience | Review scope |
+| --- | --- |
+| Party | Stag, Duo and Squad; automatic mode changes and manual override; deterministic basket totals, discounts, splits and budget checks. |
+| Food and GateSafe | Saved restaurant comparisons, demo checkout and a simulated gate handoff. Saved prices are illustrative; unknown fees are identified separately. |
+| BLAZING and CampusPass | Simulated group offers and a repeat-order incentive. Demo activity and savings are illustrative. |
+| Dineout | Separate table search, availability and booking flow. Demo reservations are simulated. |
 
-Create a feature branch, test at desktop and mobile widths, and open a pull request to `main`. Check the saved comparison and simulated pickup. For changes to the live flow, test locally without recording credentials or personal addresses.
+The public submission is designed to run in simulation. No live order, payment, reservation, rider dispatch or real pickup is needed to complete the walkthrough. The optional server-side Swiggy MCP relay discovers Food and Dineout tools at runtime. Live credentials, tool compatibility and transaction flows have not been verified for this submission. Keep the relay credentials unset on the public demo. Prices, ranking and splits are calculated in code.
 
-## Vercel
+## Run locally
 
-Import this repository with the Other preset and no build step. The configuration serves only `public/`. Keep any future live backend separate from the static deployment.
+The prototype uses HTML, CSS and vanilla JavaScript, with an optional Node.js serverless endpoint on Vercel. No dependencies are required for the simulated UI.
+
+```sh
+python3 -m http.server 5174 --bind 127.0.0.1 --directory public
+```
+
+Open [http://127.0.0.1:5174](http://127.0.0.1:5174). In a separate terminal, run the engine tests with Node.js:
+
+```sh
+node --test tests/engine.test.js
+```
+
+## Repository map
+
+| Path | Purpose |
+| --- | --- |
+| `public/index.html` | Food planner, BLAZING, CampusPass and GateSafe |
+| `public/party/` | Adaptive plan, pricing engine, Party UI, simulation and MCP adapter |
+| `api/mcp.js` | Optional server-side MCP relay |
+| `tests/engine.test.js` | Automated checks for mode transitions, pricing and ordering rules |
+| `vercel.json` | Static output and deployment configuration |
+
+The case proposal is to pilot at Amber Hostel and measure plan-to-order completion, price-led abandonment, repeat ordering and gate handoff time. The prototype demonstrates the experience; it does not establish measured impact.
