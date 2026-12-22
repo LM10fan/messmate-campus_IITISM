@@ -2,7 +2,7 @@
 
 **Swiggy campus case competition submission — Team EnCyClOpEdIc**
 
-[Open the MessMate prototype](https://messmate-ecru.vercel.app/) · [BLAZING screenshots](#-blazing-join-a-hostel-batch-and-track-it-to-your-gate) · [Run locally](#run-locally)
+[Open the MessMate prototype](https://messmate-ecru.vercel.app/) · [Party screenshots](#party-stag-duo-and-squad) · [BLAZING screenshots](#-blazing-join-a-hostel-batch-and-track-it-to-your-gate) · [Run locally](#run-locally)
 
 MessMate helps hostel students decide what to order together. A shared plan brings dietary preferences, individual budgets and the campus pickup deadline into the meal decision, then shows what each person owes before the host confirms.
 
@@ -13,6 +13,15 @@ MessMate helps hostel students decide what to order together. A shared plan brin
 3. **Review the shared cart:** Apply a pick and change an item quantity. Review the fees, discount, payable total and updated shares. Try the join window and collector selection in the Party flow.
 4. **Food → GateSafe:** Open the saved Amber gate biryani comparison, review a demo order and simulate arrival. Switch from the student pickup code to rider verification.
 5. **BLAZING:** Open the BLAZING tab, join a hostel batch and follow its simulated delivery. Then preview the CampusPass Day 5 credit or explore Dineout in Duo.
+
+## Party: Stag, Duo and Squad
+
+**One plan adapts as friends join.** In Auto mode, one diner starts in **Stag**, adding a friend switches to **Duo**, and three or more diners unlock **Squad**.
+
+| Stag · 1 diner | Duo · 2 diners | Squad · 3+ diners |
+| --- | --- | --- |
+| <img src="docs/images/party-stag.jpg" alt="Party in Auto Stag mode for one diner" width="250"> | <img src="docs/images/party-duo.jpg" alt="Party switches to Auto Duo mode when one friend joins" width="250"> | <img src="docs/images/party-squad.jpg" alt="Party switches to Auto Squad mode for three diners" width="250"> |
+| See open restaurants, check your budget and review the full price before paying. | Use one cart and split the bill item by item, or try the separate Dineout flow. | Rank meals against everyone’s diets and budgets, set a join window and let the host confirm. |
 
 ## 🔥 BLAZING: Join a hostel batch and track it to your gate
 
